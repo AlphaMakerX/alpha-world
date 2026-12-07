@@ -36,6 +36,8 @@ src/
         └── shared-kernel/
 ```
 
+本地开发：npm install，复制 .env.example 并填写环境变量，准备 PostgreSQL 后执行 npm run drizzle:push 与 npm run init:system，再 npm run dev（端口 8080）。
+
 
 
 
